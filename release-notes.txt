@@ -1,9 +1,9 @@
-DoorMaster 1.1.3 (сборка 14)
+DoorMaster 1.1.4 (сборка 15)
 
 Что нового:
 Выпущена новая версия DoorMaster.
 
 SHA-256 APK:
-2d7d01d2469dc87c7bf3a58fc4ceaaddc3c3be4340d40ef8e8e04b9ad4bb3fc5
+4979a21685b82fbbbf3d8468c8a40bc7baa966404a763f44d20d7bd46920705b
 
 Исходный код приложения в этом репозитории не публикуется.
